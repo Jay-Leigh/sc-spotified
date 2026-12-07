@@ -17,7 +17,7 @@
     <p>This policy covers the Drive Now Playing browser extension and its sign-in website.</p>
     <h2>Google account and Drive access</h2>
     <p>When you choose to connect, Google handles sign-in and permission approval. The extension uses the resulting access token to call Google Drive directly. It reads your account display name or email address to show who is connected and uses a Google Drive account identifier to keep each account’s queues and saved playlists separate.</p>
-    <p>The requested Drive permission allows reading and downloading Drive files. The extension uses it to find audio and folders, refresh the sources you follow, and load the track you play and the next track in the queue. The extension reads file information including names, IDs, types, and access metadata. Playback, waveform generation, and visualizers run in the browser. The extension leaves your Drive files and permissions intact.</p>
+    <p>The requested Drive permission allows reading and downloading Drive files. The extension uses it to find audio and folders, refresh the sources you follow, and load the track you play and the next track in the queue. The extension sends the search text you enter to Google Drive to find matching files. It reads file information including names, IDs, types, and access metadata. Playback, waveform generation, and visualizers run in the browser. The extension leaves your Drive files and permissions intact.</p>
     <h2>Local storage</h2>
     <p>The extension stores your queue, followed sources, saved playlists, and settings in browser extension storage. Access tokens stay in memory during sign-in and playback. If you export a playlist, its JSON file contains track names and Drive file references, which can include resource keys. The export is saved to a location managed by your browser, and you control where it goes after that.</p>
     <h2>Services involved</h2>
@@ -26,7 +26,7 @@
     <h2>Disconnecting and deleting data</h2>
     <p>Use <strong>Disconnect</strong> to end the player’s current Google session. To revoke the extension’s Google authorization, remove Drive Now Playing from your <a href="https://myaccount.google.com/connections">Google Account connections</a>. Remove the extension to clear the extension’s local storage. Any JSON files you exported can be deleted separately.</p>
     <h2>Contact</h2>
-    <p>For privacy questions and support, use the <a href="https://github.com/Jay-Leigh/sc-spotified/issues">project’s issue tracker</a>. Issues are public. Share account or file details only through a private support channel.</p>
+    <p>For privacy questions and support, use the <a href="https://github.com/Jay-Leigh/sc-spotified/issues">project’s issue tracker</a>. Issues are public. Keep account and file details out of public reports.</p>
   </main>
   <footer class="shell footer"><a href="./">Drive Now Playing</a></footer>
 </body>

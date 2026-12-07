@@ -36,7 +36,7 @@ if (!nonce || !/^[\da-f-]{36}$/i.test(nonce)) {
     },
     error_callback: () => {
       button.disabled = false;
-      status.textContent = 'Google sign-in was closed or blocked. Select Continue with Google to retry.';
+      status.textContent = 'Google sign-in was closed or blocked. Select Authorize Drive access to retry.';
     },
   });
   button.disabled = false;
