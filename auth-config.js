@@ -1,0 +1,1 @@
+const authConfig = { clientId: '', scope: 'https://www.googleapis.com/auth/drive.readonly' };

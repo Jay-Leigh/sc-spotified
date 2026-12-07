@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>Connect Google Drive · Drive Now Playing</title>
+  <link rel="icon" href="./icon128.png" type="image/png">
+  <link rel="stylesheet" href="./site.css">
+  <script defer src="https://accounts.google.com/gsi/client"></script>
+  <script defer src="auth-config.js"></script>
+  <script defer src="auth.js"></script>
+</head>
+<body>
+  <header class="header shell">
+    <a class="brand" href="./"><img src="./icon128.png" alt="">Drive Now Playing</a>
+    <nav aria-label="Site"><a href="./privacy.html">Privacy</a></nav>
+  </header>
+  <main class="auth-card shell">
+    <h1>Connect Google Drive</h1>
+    <p>Drive Now Playing needs read access to play your audio and update playlists from your Drive folders.</p>
+    <button type="button" id="connect" disabled>Continue with Google</button>
+    <p id="status" role="status"></p>
+  </main>
+</body>
+</html>
