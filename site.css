@@ -22,10 +22,10 @@ button { font: inherit; }
 .brand img { width: 32px; height: 32px; }
 .hero {
   display: grid;
-  grid-template-columns: minmax(0, 1fr) minmax(100px, 25%);
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   align-items: center;
   gap: clamp(20px, 5vw, 65px);
-  padding: clamp(30px, 7vw, 86px);
+  padding: clamp(24px, 4vw, 54px);
   border: 1px solid var(--outline);
   border-radius: 22px;
   background: radial-gradient(ellipse at 80% 14%, #214451, #122632 53%, #101b28 90%);
@@ -33,7 +33,12 @@ button { font: inherit; }
 h1, h2, p { margin: 0; }
 h1 { font-size: clamp(2rem, 6.5vw, 4.55rem); line-height: 1.02; letter-spacing: -.055em; }
 .hero p { margin-top: 18px; max-width: 34rem; color: var(--muted); font-size: clamp(1rem, 2vw, 1.19rem); }
-.hero-mark img { display: block; width: min(100%, 164px); margin-inline: auto; }
+.player-preview { display: block; width: 100%; height: auto; border-radius: 12px; border: 1px solid var(--outline); }
+.install { display: inline-block; margin-top: 24px; padding: .65rem 1rem; border-radius: 8px; background: var(--accent); color: #112728; font-weight: 700; text-decoration: none; }
+.install:hover { background: #b0f2e9; }
+.install-platform { display: block; margin-top: 8px; color: var(--muted); font-size: .85rem; }
+.getting-started { border-top: 1px solid var(--outline); padding: 22px 0; }
+.getting-started ol { color: var(--muted); padding-inline-start: 1.4em; }
 .features {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -71,5 +76,4 @@ h1 { font-size: clamp(2rem, 6.5vw, 4.55rem); line-height: 1.02; letter-spacing: 
   .header nav { gap: 10px; }
   .features { grid-template-columns: 1fr; }
   .hero { grid-template-columns: 1fr; }
-  .hero-mark { display: none; }
 }
