@@ -3,8 +3,27 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Play your Google Drive audio with a seekable waveform, live visualizers, and a reorderable queue.">
-  <title>Drive Now Playing</title>
+  <meta name="description" content="Play audio from Google Drive with Drive Now Playing, a Chrome extension with live folder playlists, waveform seeking, and fullscreen visualizers.">
+  <title>Drive Now Playing | Google Drive Audio Player for Chrome</title>
+  <link rel="canonical" href="https://drive.jelliapps.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Drive Now Playing | Google Drive Audio Player">
+  <meta property="og:description" content="Play your Drive audio, follow folders, and seek with a waveform.">
+  <meta property="og:url" content="https://drive.jelliapps.com/">
+  <meta property="og:image" content="https://drive.jelliapps.com/player-preview.png">
+  <meta property="og:image:alt" content="Drive Now Playing showing an audio waveform, track queue, and Drive Library">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "Drive Now Playing",
+    "url": "https://drive.jelliapps.com/",
+    "applicationCategory": "MultimediaApplication",
+    "downloadUrl": "https://chromewebstore.google.com/detail/drive-now-playing/jpeockapmococnnmmfdkfgnfhbjapocb",
+    "screenshot": "https://drive.jelliapps.com/player-preview.png"
+  }
+  </script>
   <link rel="icon" href="./icon128.png" type="image/png">
   <link rel="stylesheet" href="./site.css">
 </head>
@@ -19,10 +38,20 @@
   <main class="shell">
     <section class="hero" aria-labelledby="title">
       <div>
-        <h1 id="title">A player for your Drive audio</h1>
-        <p>Queue tracks from Google Drive, seek by waveform, and switch to a fullscreen visualizer while you listen.</p>
+        <h1 id="title">Play audio from Google Drive</h1>
+        <p>Drive Now Playing brings a reorderable queue, seekable waveforms, and fullscreen visualizers to your Drive audio library.</p>
+        <a class="install" href="https://chromewebstore.google.com/detail/drive-now-playing/jpeockapmococnnmmfdkfgnfhbjapocb">Get extension</a>
+        <span class="install-platform">Chrome Web Store</span>
       </div>
-      <div class="hero-mark" aria-hidden="true"><img src="./icon128.png" alt=""></div>
+      <img class="player-preview" src="./player-preview.png" width="1280" height="800" alt="Drive Now Playing with a waveform, playback controls, Up Next queue, and Drive Library">
+    </section>
+    <section class="getting-started" aria-labelledby="setup-title">
+      <h2 id="setup-title">How to play audio from Drive</h2>
+      <ol>
+        <li>Install Drive Now Playing from the Chrome Web Store.</li>
+        <li>Open Google Drive and click the player icon on the right.</li>
+        <li>Connect your Google account, then add tracks or follow a folder.</li>
+      </ol>
     </section>
     <section class="features" aria-label="Features">
       <article><h2>Up Next</h2><p>Pick individual tracks, follow folders, or build a queue from your Drive audio library. Drag tracks into the order you want and save playlists locally.</p></article>
