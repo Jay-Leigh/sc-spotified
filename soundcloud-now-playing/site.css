@@ -42,8 +42,12 @@ strong { color: var(--text); }
 .hero-copy p { margin-top: 1.45rem; max-width: 34ch; font-size: clamp(1.03rem, 1.72vw, 1.25rem); }
 .hero-actions { margin-top: 1.75rem; display: flex; gap: .75rem; align-items: center; flex-wrap: wrap; }
 .button { display: inline-flex; min-height: 46px; align-items: center; justify-content: center; border: 1px solid transparent; border-radius: 6px; padding: .64rem 1.15rem; white-space: nowrap; font-weight: 760; text-decoration: none; line-height: 1.2; }
-.button-install { background: var(--accent); color: #1a0c02; }
-.button-install:hover { background: #ffab7a; }
+.store-links { display: inline-flex; flex: none; align-items: center; gap: .5rem; }
+.store-link { display: inline-grid; place-items: center; width: 48px; height: 46px; border: 1px solid #72523c; border-radius: 6px; background: #1c1511; }
+.store-link:hover { background: #392315; border-color: var(--accent); }
+.store-link img { width: 26px; height: 26px; object-fit: contain; }
+.store-links-compact .store-link { width: 44px; height: 44px; }
+.store-links-compact .store-link img { width: 22px; height: 22px; }
 .button-secondary { border-color: #6a5040; background: #1c1511; color: var(--text); }
 .button-secondary:hover { border-color: var(--accent); }
 .hero-image { border: 1px solid #654730; box-shadow: 0 22px 64px #0009; border-radius: 12px; }
