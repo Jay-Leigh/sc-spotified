@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#100e0d">
+  <title>SoundCloud Now Playing | Fullscreen Player &amp; Music Visualizers</title>
+  <meta name="description" content="Open SoundCloud in fullscreen, seek on the track waveform, try nine live music visualizers, or keep playback in view with a floating mini player.">
+  <link rel="canonical" href="https://drive.jelliapps.com/soundcloud-now-playing/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="SoundCloud Now Playing | Fullscreen Player &amp; Music Visualizers">
+  <meta property="og:description" content="Open SoundCloud in fullscreen, seek on the track waveform, try nine live music visualizers, or keep playback in view with a floating mini player.">
+  <meta property="og:url" content="https://drive.jelliapps.com/soundcloud-now-playing/">
+  <meta property="og:image" content="https://drive.jelliapps.com/soundcloud-now-playing/media/copper.jpg">
+  <link rel="icon" href="media/icon.png" type="image/png">
+  <link rel="stylesheet" href="site.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header"><div class="shell site-header-inner"><a class="brand" href="./"><img src="media/icon.png" alt="" width="36" height="36"><span>SoundCloud Now Playing</span></a><nav aria-label="Main navigation"><a href="#features">Features</a><a href="support.html">Support</a><a class="header-install" href="https://chromewebstore.google.com/detail/soundcloud-now-playing/ggcpdhnillmogiioknnnjgbbacdangej">Add to Chrome</a></nav></div></header>
+  <main id="main">
+    <section class="hero">
+      <div class="shell hero-inner">
+        <div class="hero-copy">
+          <h1>SoundCloud,<br><span>fullscreen.</span></h1>
+          <p>A bigger Now Playing view, nine live audio visualizers, and a floating mini player for the SoundCloud web player.</p>
+          <div class="hero-actions"><a class="button button-install" href="https://chromewebstore.google.com/detail/soundcloud-now-playing/ggcpdhnillmogiioknnnjgbbacdangej">Add to Chrome</a><a class="button button-secondary" href="#demo">Watch demo</a></div>
+        </div>
+        <img class="hero-image" src="media/copper.jpg" alt="Desktop monitor showing SoundCloud Now Playing in fullscreen with a stereo visualizer" width="1472" height="828" fetchpriority="high">
+      </div>
+    </section>
+    <section class="features shell" id="features" aria-labelledby="features-title">
+      <div class="section-intro"><h2 id="features-title">See the player in action.</h2><p>From fullscreen listening to a compact player that floats while you work.</p></div>
+      <div class="gallery">
+        <div class="gallery-tabs" hidden><button type="button" data-panel="view-0">Fullscreen</button><button type="button" data-panel="view-1">Mini player</button><button type="button" data-panel="view-2">LED bars</button><button type="button" data-panel="view-3">Stereo</button><button type="button" data-panel="view-4">Settings</button></div>
+        <div class="gallery-views">
+            <figure id="view-0" class="gallery-panel"><img src="media/01-fullscreen-player.jpg" alt="SoundCloud Now Playing with cover artwork, the orange seekable waveform, and the playback controls" width="1280" height="800" loading="eager"><figcaption><h3>A fullscreen player for your SoundCloud tracks</h3><p>See track artwork and controls together. Hover to preview a timestamp, then click or drag the waveform to seek.</p></figcaption></figure>
+            <figure id="view-1" class="gallery-panel"><img src="media/02-floating-mini-player.jpg" alt="Floating SoundCloud mini player with artwork, waveform, and transport controls" width="1280" height="800" loading="lazy"><figcaption><h3>Keep playback in view</h3><p>On browsers with Document Picture-in-Picture, the floating player stays above other windows. At compact sizes, the waveform becomes a seekable progress line.</p></figcaption></figure>
+            <figure id="view-2" class="gallery-panel"><img src="media/03-led-visualizer.jpg" alt="Segmented LED bars moving behind the waveform and album artwork" width="1280" height="800" loading="lazy"><figcaption><h3>Nine live visualizer styles</h3><p>Alongside segmented LED bars, choose an EQ spectrum, spectrum bars, an oscilloscope ribbon, a spectral waterfall, a radial spectrum, a wireframe mesh, or a 2D or 3D Warp Ball.</p></figcaption></figure>
+            <figure id="view-3" class="gallery-panel"><img src="media/04-stereo-visualizers.jpg" alt="Stereo screen-edge visualization with separate left and right wave patterns" width="1280" height="800" loading="lazy"><figcaption><h3>See the left and right channels</h3><p>Combine both channels, put them side by side, or move them to the edges of the screen.</p></figcaption></figure>
+            <figure id="view-4" class="gallery-panel"><img src="media/05-visualizer-settings.jpg" alt="Open visualizer settings menu beside a stereo visualization" width="1280" height="800" loading="lazy"><figcaption><h3>Make the player yours</h3><p>Tune the size and opacity, choose a blurred cover-art or solid black background, and decide whether the cover and controls stay visible while idle.</p></figcaption></figure>
+        </div>
+      </div>
+    </section>
+    <section class="demo-section" id="demo" aria-labelledby="demo-title">
+      <div class="shell demo-inner">
+        <div><h2 id="demo-title">Watch the demo.</h2><p>See the waveform, visualizers, and player controls while a track is playing.</p><a class="text-link" href="https://www.youtube.com/watch?v=K9rC2dePTZQ">Open on YouTube</a></div>
+        <div id="demo-player" class="demo-player">
+          <a class="demo-play" id="load-video" href="https://www.youtube.com/watch?v=K9rC2dePTZQ" aria-label="Play the SoundCloud Now Playing demo">
+            <img src="media/graphite.jpg" alt="" width="1472" height="828" loading="lazy">
+            <span class="play-symbol" aria-hidden="true"></span>
+          </a>
+        </div>
+      </div>
+    </section>
+    <section class="shell start" aria-labelledby="start-title">
+      <div><h2 id="start-title">Start with a track.</h2><p>Add the extension, play a track on SoundCloud, then choose <strong>Now Playing</strong> or <strong>Mini Player</strong> in the bottom playback bar.</p><a class="text-link" href="support.html">Get help with setup</a></div>
+      <a class="button button-install" href="https://chromewebstore.google.com/detail/soundcloud-now-playing/ggcpdhnillmogiioknnnjgbbacdangej">Add to Chrome</a>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="shell footer-inner"><div><a class="brand" href="./"><img src="media/icon.png" alt="" width="36" height="36"><span>SoundCloud Now Playing</span></a><p>An independent browser extension for SoundCloud.</p></div><nav aria-label="Footer"><a href="support.html">Support</a><a href="privacy.html">Privacy</a><a href="https://chromewebstore.google.com/detail/soundcloud-now-playing/ggcpdhnillmogiioknnnjgbbacdangej">Chrome Web Store</a></nav></div></footer>
+</body>
+</html>
